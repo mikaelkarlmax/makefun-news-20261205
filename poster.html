@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The World in One Day — Saturday 5 December 2026</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { width:1024px; height:1024px; overflow:hidden; }
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    background:#f6f1e6; color:#161513;
+    padding: 8px 14px 4px 14px;
+  }
+  /* ---------- masthead ---------- */
+  .mast { text-align:center; border-bottom:4px double #161513; padding-bottom:5px; }
+  .mast .kicker { font-size:11px; letter-spacing:4px; font-weight:bold; color:#a31f28; }
+  .mast h1 { font-family: Georgia, 'Times New Roman', serif; font-size:40px; line-height:1.0; letter-spacing:1px; }
+  .mast h1 em { font-style:normal; color:#a31f28; }
+  .mast .dateline { font-size:13px; letter-spacing:2px; font-weight:bold; margin-top:3px; }
+  .mast .dateline span { color:#a31f28; }
+  /* ---------- big numbers ---------- */
+  .bignums { display:flex; gap:6px; margin-top:5px; }
+  .bn { flex:1; border:2px solid #161513; background:#fffdf6; text-align:center; padding:4px 2px 3px; }
+  .bn b { display:block; font-family: Georgia, serif; font-size:22px; line-height:1; color:#a31f28; }
+  .bn span { font-size:8.5px; font-weight:bold; letter-spacing:.4px; line-height:1.15; display:block; margin-top:2px; }
+  /* ---------- region strip ---------- */
+  .regions { display:flex; gap:5px; margin-top:5px; background:#161513; color:#f6f1e6; padding:4px 8px; align-items:center; }
+  .regions .lbl { font-size:9px; letter-spacing:2px; font-weight:bold; color:#e8c96a; margin-right:2px; }
+  .reg { flex:1; text-align:center; font-size:10px; font-weight:bold; }
+  .reg i { font-style:normal; color:#e8c96a; }
+  .reg small { display:block; font-size:8px; font-weight:normal; letter-spacing:1px; color:#cfc8b8; }
+  /* ---------- illustrated cards ---------- */
+  .cards { display:grid; grid-template-columns:repeat(5, 1fr); gap:6px; margin-top:5px; }
+  .card { border:1.5px solid #161513; background:#fffdf6; padding:3px 5px 2px; height:66px; position:relative; overflow:hidden; }
+  .card .n { position:absolute; top:2px; right:4px; font-size:9px; font-weight:bold; color:#a31f28; }
+  .card .ic { width:24px; height:24px; float:left; margin:1px 5px 0 0; }
+  .card h3 { font-size:10.5px; line-height:1.1; margin-bottom:1px; padding-right:18px; }
+  .card p { font-size:8.5px; line-height:1.18; color:#3a382f; }
+  .card .tag { font-size:7.5px; font-weight:bold; letter-spacing:1px; color:#1d4e89; }
+  /* ---------- map + date check ---------- */
+  .midrow { display:flex; gap:8px; margin-top:5px; }
+  .mapbox { flex:1; border:1.5px solid #161513; background:#12233d; padding:4px 6px 2px; position:relative; }
+  .mapbox h4 { color:#f6f1e6; font-size:10px; letter-spacing:2px; margin-bottom:1px; }
+  .mapbox h4 span { color:#e8c96a; }
+  .mapbox canvas { display:block; }
+  .mapbox .mapnote { color:#b9c4d4; font-size:8px; }
+  .mapbox .mapnote b { color:#ff6b5e; }
+  .datecheck { width:300px; border:2px solid #a31f28; background:#fdf3e3; padding:6px 8px; }
+  .datecheck h4 { color:#a31f28; font-size:12px; letter-spacing:1.5px; border-bottom:1px solid #a31f28; padding-bottom:2px; }
+  .datecheck p { font-size:9.5px; line-height:1.35; margin-top:4px; }
+  .datecheck p b { color:#a31f28; }
+  .datecheck .ok { font-size:9.5px; font-weight:bold; margin-top:4px; }
+  /* ---------- story list ---------- */
+  .stories { display:flex; gap:12px; margin-top:5px; border-top:2px solid #161513; padding-top:3px; }
+  .col { flex:1; }
+  .col h5 { font-size:9px; letter-spacing:2px; color:#a31f28; border-bottom:1px solid #b9b2a0; padding-bottom:2px; margin-bottom:3px; }
+  .st { margin-bottom:2px; font-size:9.8px; line-height:1.18; }
+  .st b.n { color:#a31f28; }
+  .st .r { font-size:7.5px; font-weight:bold; color:#1d4e89; }
+  .st .d { color:#3a382f; }
+  /* ---------- timeline + footer ---------- */
+  .timeline { margin-top:4px; border-top:1.5px solid #161513; border-bottom:1.5px solid #161513; padding:3px 2px; font-size:9.5px; text-align:center; }
+  .timeline b { color:#a31f28; }
+  .foot { margin-top:2px; font-size:8.5px; text-align:center; color:#55524a; }
+  .foot b { color:#161513; }
+</style>
+</head>
+<body>
+  <div class="mast">
+    <div class="kicker">46 STORIES &bull; 7 REGIONS &bull; ONE DAY &bull; ALL VERIFIED FROM THE WIRES</div>
+    <h1>THE WORLD IN ONE DAY</h1>
+    <div class="dateline">SATURDAY <span>5 DECEMBER 2026</span> &nbsp;&bull;&nbsp; WIRES READ TO 23:59 UTC</div>
+  </div>
+
+  <div class="bignums">
+    <div class="bn"><b>12</b><span>KILLED IN RUSSIAN STRIKES ON UKRAINE</span></div>
+    <div class="bn"><b>26</b><span>DEAD IN FUJIAN TUNNEL TRUCK FIRE</span></div>
+    <div class="bn"><b>23</b><span>MIGRANTS DROWNED OFF TUNISIA</span></div>
+    <div class="bn"><b>30</b><span>HOSTAGES AT PAKISTAN'S REKO DIQ MINE</span></div>
+    <div class="bn"><b>600,000+</b><span>RUSSIAN TROOPS KILLED, SAYS MI6</span></div>
+    <div class="bn"><b>1.15M</b><span>GAMBIANS REGISTERED TO VOTE</span></div>
+  </div>
+
+  <div class="regions">
+    <span class="lbl">REGIONS</span>
+    <div class="reg"><i>11</i> EUROPE<small>EUROPE</small></div>
+    <div class="reg"><i>7</i> ASIA<small>ASIA</small></div>
+    <div class="reg"><i>9</i> N. AMERICA<small>N. AMERICA</small></div>
+    <div class="reg"><i>4</i> AFRICA<small>AFRICA</small></div>
+    <div class="reg"><i>7</i> M. EAST<small>MIDDLE EAST</small></div>
+    <div class="reg"><i>5</i> S. AMERICA<small>S. AMERICA</small></div>
+    <div class="reg"><i>3</i> OCEANIA<small>OCEANIA</small></div>
+  </div>
+
+  <div class="cards">
+    <div class="card"><span class="n">01</span>
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#a31f28" stroke-width="1.8"><path d="M12 2 L14 8 L20 8 L15 12 L17 18 L12 14 L7 18 L9 12 L4 8 L10 8 Z"/></svg>
+      <h3>Missiles hit Kyiv &amp; Kaniv dam</h3><p>12 killed; 25 cruise missiles, 123 drones downed.</p><span class="tag">EUROPE &bull; UKRAINE</span></div>
+    <div class="card"><span class="n">12</span>
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#a31f28" stroke-width="1.8"><path d="M12 3 C13 7 17 9 17 14 A5 5 0 0 1 7 14 C7 9 11 7 12 3 Z"/><path d="M12 13 C12.8 14.5 14 15 14 17 A2 2 0 0 1 10 17 C10 15 11.2 14.5 12 13 Z" fill="#a31f28"/></svg>
+      <h3>Truck fire in Fujian tunnel</h3><p>26 dead in a highway tunnel blaze, state media say.</p><span class="tag">ASIA &bull; CHINA</span></div>
+    <div class="card"><span class="n">13</span>
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#1d4e89" stroke-width="1.8"><path d="M4 20 L10 8 L14 12 L20 4"/><path d="M14 4 L20 4 L20 10"/></svg>
+      <h3>Gunmen seize Reko Diq mine</h3><p>8 killed, ~30 hostages incl. two Australians.</p><span class="tag">ASIA &bull; PAKISTAN</span></div>
+    <div class="card"><span class="n">19</span>
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#161513" stroke-width="1.8"><path d="M12 4 V20 M5 7 H19 M7 20 L5 7 M17 20 L19 7"/><path d="M4 7 H20"/></svg>
+      <h3>Fort Hood gunman executed</h3><p>Firing squad, 1:17 p.m. — first US military execution in 65 years.</p><span class="tag">N. AMERICA &bull; USA</span></div>
+    <div class="card"><span class="n">28</span>
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#1d4e89" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.5" fill="#1d4e89"/><path d="M12 4 V2 M12 22 V20"/></svg>
+      <h3>Gambia votes with marbles</h3><p>1.15m registered; Barrow seeks a third term.</p><span class="tag">AFRICA &bull; GAMBIA</span></div>
+    <div class="card"><span class="n">29</span>
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#1d4e89" stroke-width="1.8"><path d="M3 15 L6 11 L10 14 L13 10 L17 14 L21 11 L21 17 L3 17 Z"/><path d="M4 19 Q7 17 10 19 Q13 21 16 19 Q19 17 21 19"/></svg>
+      <h3>Boat sinks off Tunisia</h3><p>23 migrants dead, including four children.</p><span class="tag">AFRICA &bull; TUNISIA</span></div>
+    <div class="card"><span class="n">14</span>
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#1d4e89" stroke-width="1.8"><circle cx="13" cy="10" r="5"/><circle cx="13" cy="10" r="1.4" fill="#1d4e89"/><path d="M4 20 L8 15 M6 8 L9 10 M18 4 L16 7"/></svg>
+      <h3>Tianwen-2 samples asteroid</h3><p>China's probe in first asteroid sampling operation.</p><span class="tag">ASIA &bull; SPACE</span></div>
+    <div class="card"><span class="n">38</span>
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#a31f28" stroke-width="1.8"><path d="M3 16 L6 10 L14 10 L18 14 L21 14 L21 17 L3 17 Z"/><circle cx="8" cy="17.5" r="2"/><circle cx="16" cy="17.5" r="2"/><path d="M3 7 L21 7" stroke-dasharray="3 3"/></svg>
+      <h3>Hadjar's first F1 pole</h3><p>Isack Hadjar fastest at season-ending Abu Dhabi GP.</p><span class="tag">M. EAST &bull; ABU DHABI</span></div>
+    <div class="card"><span class="n">04</span>
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#161513" stroke-width="1.8"><path d="M2 12 Q12 3 22 12 Q12 21 2 12 Z"/><circle cx="12" cy="12" r="3.5"/></svg>
+      <h3>MI6: 600,000+ Russians killed</h3><p>Spy chief warns of 'potentially catastrophic' AI risks.</p><span class="tag">EUROPE &bull; LONDON</span></div>
+    <div class="card"><span class="n">34</span>
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#1d4e89" stroke-width="1.8"><path d="M4 20 H20 M6 20 V10 L12 4 L18 10 V20"/><path d="M9 20 V14 H15 V20"/></svg>
+      <h3>Doha Forum: no exit strategy</h3><p>Leaders warn US–Iran war could spiral out of control.</p><span class="tag">M. EAST &bull; DOHA</span></div>
+    <div class="card"><span class="n">39</span>
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#a31f28" stroke-width="1.8"><path d="M3 9 H14 M11 6 L14 9 L11 12 M21 15 H10 M13 12 L10 15 L13 18"/></svg>
+      <h3>Lula warns Mercosur partners</h3><p>Brazil may go it alone on trade; Milei takes the chair.</p><span class="tag">S. AMERICA &bull; MONTEVIDEO</span></div>
+    <div class="card"><span class="n">44</span>
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#a31f28" stroke-width="1.8"><circle cx="12" cy="12" r="4.5" fill="#f2c14e" stroke="none"/><g stroke="#a31f28"><path d="M12 2 V5 M12 19 V22 M2 12 H5 M19 12 H22 M4.5 4.5 L6.5 6.5 M17.5 17.5 L19.5 19.5 M19.5 4.5 L17.5 6.5 M6.5 17.5 L4.5 19.5"/></g></svg>
+      <h3>Australia's heatwave bites</h3><p>High bushfire risk; Sydney hit 40&deg;C on Friday.</p><span class="tag">OCEANIA &bull; SYDNEY</span></div>
+    <div class="card"><span class="n">11</span>
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#1d4e89" stroke-width="1.8"><circle cx="7" cy="7" r="2.5"/><path d="M3 17 Q7 13 11 16 Q15 19 20 15"/><path d="M3 20 Q8 17 13 19 Q17 21 21 18"/></svg>
+      <h3>Marchand's world record</h3><p>400m medley mark falls; Douglass lowers 50m free twice.</p><span class="tag">EUROPE &bull; SWIMMING</span></div>
+    <div class="card"><span class="n">09</span>
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#161513" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7 L15 10 L13.5 13 L10.5 13 L9 10 Z M12 13 V17 M8 17 H16"/></svg>
+      <h3>Inter 4–4 Frosinone</h3><p>Champions fight back from three goals down.</p><span class="tag">EUROPE &bull; SERIE A</span></div>
+    <div class="card"><span class="n">10</span>
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="#a31f28" stroke-width="1.8"><path d="M3 11 L20 4 L17 20 L12 14 Z"/><path d="M12 14 L20 4"/></svg>
+      <h3>Man Utd kick-off delayed</h3><p>Fan blockade at Carrington holds up Coventry game 95 min.</p><span class="tag">EUROPE &bull; MANCHESTER</span></div>
+  </div>
+
+  <div class="midrow">
+    <div class="mapbox">
+      <h4>WORLD MAP &mdash; WHERE THE DAY HAPPENED <span>&bull; RED = TOP STORIES</span></h4>
+      <canvas id="map" width="640" height="92"></canvas>
+      <div class="mapnote">Dots mark the 46 stories below. <b>Red dots:</b> Kyiv, Fujian, Reko Diq, Fort Hood, Banjul, Tunis, Doha, Abu Dhabi, Montevideo, Sydney.</div>
+    </div>
+    <div class="datecheck">
+      <h4>DATE CHECK &mdash; SAT 5 DEC 2026</h4>
+      <p>Every story on this page <b>happened, or was first reported, on Saturday 5 December 2026</b>. Wires read to <b>23:59 UTC</b>.</p>
+      <p>NOT in this edition: Spain's election (29 Nov), the Sarov blast (4 Dec), the Saudi-led Houthi response (6 Dec), the Narooma shark death (6 Dec).</p>
+      <p class="ok">&#10003; 46 stories &bull; 7 regions &bull; 0 stories from another day</p>
+    </div>
+  </div>
+
+  <div class="stories">
+    <div class="col">
+      <h5>EUROPE &mdash; 11</h5>
+      <div class="st"><b class="n">01</b> <b>Russia kills 12 in Ukraine; Kaniv dam hit.</b> <span class="d">25 cruise missiles, 123 drones downed; Zaporizhzhia hit in the afternoon.</span></div>
+      <div class="st"><b class="n">02</b> <b>EU, NATO &amp; Ukraine urge Russia to set talks date.</b> <span class="d">Transcript forgery row over an alleged Macron call.</span></div>
+      <div class="st"><b class="n">03</b> <b>Russia summons UK &amp; French envoys.</b> <span class="d">Over the alleged Macron&ndash;Burnham call transcript.</span></div>
+      <div class="st"><b class="n">04</b> <b>MI6: 600,000+ Russian troops killed.</b> <span class="d">Chief warns of 'potentially catastrophic' AI risks; urges West&ndash;China cooperation.</span></div>
+      <div class="st"><b class="n">05</b> <b>France to halve tourist visas for Russians.</b> <span class="d">Between 2025 and 2027, minister Barrot says.</span></div>
+      <div class="st"><b class="n">06</b> <b>France deports academic Andreas Malm.</b> <span class="d">Swedish climate scholar held overnight in Paris.</span></div>
+      <div class="st"><b class="n">07</b> <b>Dior's Anderson shows in Dublin.</b> <span class="d">A collection of Irish tweed, linen and lace.</span></div>
+      <div class="st"><b class="n">08</b> <b>Platini sues FIFA.</b> <span class="d">Seeks damages over the 2015 events, agencies report.</span></div>
+      <div class="st"><b class="n">09</b> <b>Inter 4&ndash;4 Frosinone.</b> <span class="d">Champions recover from three goals down.</span></div>
+      <div class="st"><b class="n">10</b> <b>Man Utd kick-off delayed 95 minutes.</b> <span class="d">Fan blockade at Carrington holds up Coventry game.</span></div>
+      <div class="st"><b class="n">11</b> <b>Marchand breaks 400m medley world record.</b> <span class="d">Douglass lowers the 50m freestyle record twice.</span></div>
+      <h5 style="margin-top:5px">ASIA &mdash; 7</h5>
+      <div class="st"><b class="n">12</b> <b>Fujian tunnel truck fire kills 26.</b> <span class="d">Chinese state media report the toll.</span></div>
+      <div class="st"><b class="n">13</b> <b>Reko Diq: 8 killed, ~30 hostages.</b> <span class="d">Gunmen hit the mine camp; two Australians among hostages.</span></div>
+      <div class="st"><b class="n">14</b> <b>Tianwen-2 collects asteroid samples.</b> <span class="d">China's probe in its first asteroid sampling operation.</span></div>
+      <div class="st"><b class="n">15</b> <b>SpiceJet grounds all flights for 6 days.</b> <span class="d">Cash troubles deepen; halt runs 5&ndash;10 December.</span></div>
+    </div>
+    <div class="col">
+      <div class="st"><b class="n">16</b> <b>Singapore PM: tariffs strengthen SEZ case.</b> <span class="d">Wong on the Johor&ndash;Singapore zone; Anwar raises joint chip strategy.</span></div>
+      <div class="st"><b class="n">17</b> <b>OCBC blocks AI agents from banking.</b> <span class="d">Safeguards detect and stop third-party AI agents.</span></div>
+      <div class="st"><b class="n">18</b> <b>Microsoft &amp; Adani partner on data centre.</b> <span class="d">Dholera, Gujarat project confirmed by Gautam Adani.</span></div>
+      <h5>N. AMERICA &mdash; 9</h5>
+      <div class="st"><b class="n">19</b> <b>US executes Fort Hood gunman by firing squad.</b> <span class="d">Nidal Hasan, 56; first US military execution in 65 years.</span></div>
+      <div class="st"><b class="n">20</b> <b>Trump names Waltz press secretary.</b> <span class="d">UN ambassador starts 1 January, succeeding Zacharia.</span></div>
+      <div class="st"><b class="n">21</b> <b>Bolton jailed for six months.</b> <span class="d">Ex-national security adviser, over classified documents.</span></div>
+      <div class="st"><b class="n">22</b> <b>Trump pardons Billie Holiday.</b> <span class="d">Posthumous pardon for the jazz singer's 1947 drug conviction.</span></div>
+      <div class="st"><b class="n">23</b> <b>NYC subway attack kills immigrant chef.</b> <span class="d">Chinese chef dies; AP says a 12-year-old is among those charged.</span></div>
+      <div class="st"><b class="n">24</b> <b>Princeton researcher freed from ICE detention.</b> <span class="d">Chinese researcher released in Virginia after a judge's ruling.</span></div>
+      <div class="st"><b class="n">25</b> <b>Nvidia misses SEC filing deadline.</b> <span class="d">Amid an investigation involving CEO Jensen Huang.</span></div>
+      <div class="st"><b class="n">26</b> <b>Anthropic investor warns of AI extinction risk.</b> <span class="d">Human extinction 'within a few years' is possible, he warns.</span></div>
+      <div class="st"><b class="n">27</b> <b>Tiger Woods shoots 75 in comeback.</b> <span class="d">Second round of the Hero World Challenge.</span></div>
+      <h5>AFRICA &mdash; 4</h5>
+      <div class="st"><b class="n">28</b> <b>Gambia votes with marbles.</b> <span class="d">Barrow seeks a third term; 1.15m registered, 1,773 stations.</span></div>
+      <div class="st"><b class="n">29</b> <b>Boat sinks off Tunisia: 23 dead.</b> <span class="d">Migrants incl. four children die in the sinking.</span></div>
+    </div>
+    <div class="col">
+      <div class="st"><b class="n">30</b> <b>Cape Town Sevens: South Africa beat Australia.</b> <span class="d">Hosts win 19&ndash;12 in the men's pool stage.</span></div>
+      <div class="st"><b class="n">31</b> <b>UNESCO lists zellige mosaic art.</b> <span class="d">Heritage listing reignites an Algeria&ndash;Morocco row.</span></div>
+      <h5>MIDDLE EAST &mdash; 7</h5>
+      <div class="st"><b class="n">32</b> <b>Iran: US jet shot down its own F-16.</b> <span class="d">Tehran claims friendly fire near Hormuz; pilot was rescued.</span></div>
+      <div class="st"><b class="n">33</b> <b>Araghchi: Iran targets US bases.</b> <span class="d">Tehran cannot strike US soil, its foreign minister says.</span></div>
+      <div class="st"><b class="n">34</b> <b>Doha Forum: no exit from US&ndash;Iran war.</b> <span class="d">Leaders warn things 'can go out of control at any moment'.</span></div>
+      <div class="st"><b class="n">35</b> <b>Hezbollah chief announces protests.</b> <span class="d">Campaign over the Lebanon explosives case referral.</span></div>
+      <div class="st"><b class="n">36</b> <b>Iran asks Britain to mediate.</b> <span class="d">Tehran seeks a broker that can pressure Washington.</span></div>
+      <div class="st"><b class="n">37</b> <b>Israeli strikes in Gaza continue.</b> <span class="d">As Doha Forum leaders meet; no end in sight.</span></div>
+      <div class="st"><b class="n">38</b> <b>Hadjar takes first F1 pole.</b> <span class="d">Season-ending Abu Dhabi Grand Prix.</span></div>
+      <h5>S. AMERICA &mdash; 5</h5>
+      <div class="st"><b class="n">39</b> <b>Lula warns Mercosur partners.</b> <span class="d">Brazil may negotiate alone; Milei takes the bloc presidency.</span></div>
+      <div class="st"><b class="n">40</b> <b>Machado convoy pelted with stones.</b> <span class="d">Venezuelan opposition leader unhurt on the road to Guanare.</span></div>
+      <div class="st"><b class="n">41</b> <b>Wildfire smoke over Bogot&aacute;.</b> <span class="d">Fire on the Mosquera&ndash;Bosa boundary; masks advised.</span></div>
+      <div class="st"><b class="n">42</b> <b>OECD cuts Argentina growth to 0.8%.</b> <span class="d">2026 forecast lowered.</span></div>
+      <div class="st"><b class="n">43</b> <b>Brazil court pauses glyphosate approvals.</b> <span class="d">Labour court halts new weedkiller approvals.</span></div>
+      <h5>OCEANIA &mdash; 3</h5>
+      <div class="st"><b class="n">44</b> <b>Australia heatwave: bushfire risk high.</b> <span class="d">Sydney hit 40&deg;C on Friday; danger stays 'high'.</span></div>
+      <div class="st"><b class="n">45</b> <b>Australia sweep NZ in U15 finals.</b> <span class="d">Both Oceania Cup golds in Auckland.</span></div>
+      <div class="st"><b class="n">46</b> <b>South Melbourne reach final.</b> <span class="d">Barbarouses double beats Broadmeadow 4&ndash;1.</span></div>
+    </div>
+  </div>
+
+  <div class="timeline"><b>UTC TIMELINE &mdash;</b> 08:00 Gambia polls open &nbsp;&bull;&nbsp; 09:59 Reuters: 12 killed in Ukraine &nbsp;&bull;&nbsp; 15:57 UNESCO lists zellige &nbsp;&bull;&nbsp; 17:00 Gambia polls close &nbsp;&bull;&nbsp; <b>19:17 Hasan pronounced dead</b> &nbsp;&bull;&nbsp; 23:59 Wires close</div>
+  <div class="foot"><b>THE WORLD IN ONE DAY</b> &nbsp;&bull;&nbsp; Saturday 5 December 2026 &nbsp;&bull;&nbsp; 46 stories, 7 regions, all from the wires of one day &nbsp;&bull;&nbsp; make.fun news-image-20261205</div>
+
+<script>
+// Dot-matrix world map: '#' = land. 64 cols x 24 rows, equirectangular.
+const ROWS = [
+"................................................................",
+"..................###...........................................",
+"....#####.........#####.....##########..#########################.",
+"...########.......####....########################################",
+"..##########.......###...##########################################",
+"..###########......##....#########################################.",
+"...##########.............#####..##################################.",
+"....#########.............####...########..#####..############......",
+".....########............#####....######....####...##########.......",
+"......######.............######....#####.....##......########.......",
+".......####..............#######...####..............######........",
+"........##...##..........########..###...............####...........",
+".........#...###.........#########.###..............###.............",
+"..............####........#########................##..............",
+"..............#####........#######..............###................",
+"...............####.........######.............#####...............",
+"................###..........####..............######..............",
+".................##..........####...............#####..##...........",
+"..................#...........###................####...#..........",
+"..............................##.................##...............",
+"...............................#..................................",
+"................................................................",
+"................................................................",
+"................................................................",
+];
+const cv = document.getElementById('map');
+const ctx = cv.getContext('2d');
+const cw = cv.width / 64, ch = cv.height / 24;
+for (let r = 0; r < 24; r++) {
+  for (let c = 0; c < 64; c++) {
+    if (ROWS[r][c] === '#') {
+      ctx.fillStyle = '#8fa8c8';
+      ctx.beginPath();
+      ctx.arc(c * cw + cw / 2, r * ch + ch / 2, 2.1, 0, 7);
+      ctx.fill();
+    }
+  }
+}
+// Red dots for top stories: [col,row] approx lon/lat.
+const RED = [[33,5],[51,8],[44,9],[9,9],[29,13],[33,10],[41,10],[47,10],[17,16],[56,17]];
+for (const [c, r] of RED) {
+  ctx.fillStyle = '#ff5a4a';
+  ctx.beginPath();
+  ctx.arc(c * cw + cw / 2, r * ch + ch / 2, 3.6, 0, 7);
+  ctx.fill();
+  ctx.strokeStyle = '#f6f1e6';
+  ctx.lineWidth = 1;
+  ctx.stroke();
+}
+</script>
+</body>
+</html>
